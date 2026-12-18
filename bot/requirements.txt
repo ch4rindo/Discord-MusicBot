@@ -1,4 +1,4 @@
-discord.py
-wavelink
-python-dotenv
-aiohttp
+discord.py==2.6.4
+wavelink==3.4.1
+python-dotenv==1.2.4
+aiohttp==3.14.5
